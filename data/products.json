@@ -323,13 +323,12 @@
   {
     "id": "elfbar-sweet-king-40k-bubbaloo-tutti-frutti-ju5x",
     "brand": "ELFBAR ICE KING 40K",
-    "flavor": "MELON GRAPE MENTHOL  (SIN STOCK)",
+    "flavor": "MELON GRAPE MENTHOL",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-sweet-king",
     "img": "elfbar-sweet-king-40k_bubbaloo-tutti-frutti.jpg",
     "provinces": [
-      "catamarca",
       "cordoba"
     ]
   },
@@ -427,8 +426,7 @@
     "tag": "elfbar-iceking",
     "img": "elfbar-ice-king-40k_sour-apple-ice.jfif",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -446,7 +444,7 @@
   {
     "id": "elfbar-ice-king-40k-baja-splash-kpiw",
     "brand": "ELFBAR ICE KING 40K",
-    "flavor": "MIAMI MINT",
+    "flavor": "MIAMI MINT  (SIN STOCK)",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-iceking",
@@ -914,8 +912,7 @@
     "tag": "elfbar-iceking",
     "img": "elfbar-ice-king-40k_green-apple-ice.jfif",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
