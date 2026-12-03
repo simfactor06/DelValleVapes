@@ -492,7 +492,7 @@
   {
     "id": "elfbar-te-30k-peach-mango-watermelon-u90m",
     "brand": "ELFBAR TE 30K",
-    "flavor": "PEACH MANGO WATERMELON  (SIN STOCK)",
+    "flavor": "PEACH MANGO WATERMELON",
     "price": 23500,
     "puffs": "30000",
     "tag": "elfbar-te30k",
@@ -791,8 +791,7 @@
     "tag": "elfbar-te30k",
     "img": "elfbar-te-30k_cherry-strazz.jfif",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -1107,8 +1106,7 @@
     "tag": "elfbar-te30k",
     "img": "elfbar-te-30k_strawberry-ice.webp",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
