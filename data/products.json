@@ -2,7 +2,7 @@
   {
     "id": "rabbeats-watermelon-ice",
     "brand": "RabBeats RC50000",
-    "flavor": "Watermelon Ice",
+    "flavor": "Watermelon Ice  (SIN STOCK)",
     "price": 24500,
     "puffs": "50000",
     "img": "rabbeats-rc50000_watermelon-ice.jfif",
@@ -53,7 +53,7 @@
   {
     "id": "rabbeats-strawberry-kiwi-ice",
     "brand": "RabBeats RC50000",
-    "flavor": "MIAMI MINT",
+    "flavor": "MIAMI MINT  (SIN STOCK)",
     "price": 24500,
     "puffs": "50000",
     "img": "rabbeats-rc50000_kiwi-passion-fruit-guava.jfif",
@@ -323,7 +323,7 @@
   {
     "id": "elfbar-sweet-king-40k-bubbaloo-tutti-frutti-ju5x",
     "brand": "ELFBAR ICE KING 40K",
-    "flavor": "MELON GRAPE MENTHOL",
+    "flavor": "MELON GRAPE MENTHOL  (SIN STOCK)",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-sweet-king",
@@ -359,7 +359,7 @@
   {
     "id": "elfbar-ice-king-summer-edition-40k-green-apple-slush-icfq",
     "brand": "ELFBAR ICE KING SUMMER EDITION 40K",
-    "flavor": "GREEN APPLE SLUSH",
+    "flavor": "GREEN APPLE SLUSH  (SIN STOCK)",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-iceking",
@@ -420,7 +420,7 @@
   {
     "id": "elfbar-ice-king-40k-sour-apple-ice-v2bl",
     "brand": "ELFBAR ICE KING 40K",
-    "flavor": "SOUR APPLE ICE",
+    "flavor": "SOUR APPLE ICE  (SIN STOCK)",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-iceking",
@@ -498,7 +498,6 @@
     "tag": "elfbar-te30k",
     "img": "elfbar-te-30k_peach-mango-watermelon.jfif",
     "provinces": [
-      "catamarca",
       "cordoba"
     ]
   },
@@ -511,7 +510,6 @@
     "tag": "elfbar-te30k",
     "img": "elfbar-te-30k_bubbalo-tutti-frutti.jfif",
     "provinces": [
-      "catamarca",
       "cordoba"
     ]
   },
@@ -651,7 +649,7 @@
   {
     "id": "elfbar-trio-40k-watermelon-1ove",
     "brand": "ELFBAR TRIO 40K",
-    "flavor": "WATERMELON ICE",
+    "flavor": "WATERMELON ICE  (SIN STOCK)",
     "price": 26000,
     "puffs": "40000",
     "tag": "elfbar-trio-40k",
@@ -701,7 +699,7 @@
   {
     "id": "elfbar-trio-40k-sakura-grape-mjgh",
     "brand": "ELFBAR TRIO 40K",
-    "flavor": "GRAPE",
+    "flavor": "GRAPE  (SIN STOCK)",
     "price": 26000,
     "puffs": "40000",
     "tag": "elfbar-trio-40k",
@@ -749,7 +747,7 @@
   {
     "id": "elfbar-bc-15k-tropical-lemonade-meut",
     "brand": "ELFBAR BC 15K",
-    "flavor": "TROPICAL LEMONADE",
+    "flavor": "TROPICAL LEMONADE  (SIN STOCK)",
     "price": 16000,
     "puffs": "15000",
     "tag": "te6000",
@@ -785,7 +783,7 @@
   {
     "id": "elfbar-te-30k-cherry-strazz-wjmn",
     "brand": "ELFBAR TE 30K",
-    "flavor": "CHERRY STRAZZ",
+    "flavor": "CHERRY STRAZZ  (SIN STOCK)",
     "price": 23500,
     "puffs": "30000",
     "tag": "elfbar-te30k",
@@ -966,7 +964,7 @@
   {
     "id": "elfbar-ice-king-40k-miami-mint-nbar",
     "brand": "ELFBAR ICE KING 40K",
-    "flavor": "Miami Mint",
+    "flavor": "Miami Mint  (SIN STOCK)",
     "price": 27000,
     "puffs": "40000",
     "tag": "elfbar-iceking",
@@ -1069,7 +1067,6 @@
     "tag": "elfbar-te30k",
     "img": "elfbar-te-30k_peach-mango-watermelon.webp",
     "provinces": [
-      "catamarca",
       "cordoba"
     ]
   },
