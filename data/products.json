@@ -1213,5 +1213,29 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-shisha-40k-double-apple-ice-6yky",
+    "brand": "IGNITE SHISHA 40K",
+    "flavor": "DOUBLE APPLE ICE",
+    "price": 10,
+    "puffs": "400000",
+    "tag": "ignite",
+    "img": "ignite-shisha-40k_double-apple-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-shisha-40k-triple-mint-vxez",
+    "brand": "IGNITE SHISHA 40K",
+    "flavor": "TRIPLE MINT",
+    "price": 10,
+    "puffs": "400000",
+    "tag": "ignite",
+    "img": "ignite-shisha-40k_triple-mint.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
