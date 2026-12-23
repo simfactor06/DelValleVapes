@@ -1237,5 +1237,41 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-shisha-40k-white-grape-ice-7aej",
+    "brand": "IGNITE SHISHA 40K",
+    "flavor": "WHITE GRAPE ICE",
+    "price": 10,
+    "puffs": "40000",
+    "tag": "ignite",
+    "img": "ignite-shisha-40k_white-grape-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-shisha-40k-melon-mango-berries-o2ep",
+    "brand": "IGNITE SHISHA 40K",
+    "flavor": "MELON MANGO BERRIES",
+    "price": 10,
+    "puffs": "40000",
+    "tag": "ignite",
+    "img": "ignite-shisha-40k_melon-mango-berries.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-v300-ultra-slim-strawberry-ice-emg0",
+    "brand": "IGNITE V300 ULTRA SLIM",
+    "flavor": "STRAWBERRY ICE",
+    "price": 10,
+    "puffs": "30000",
+    "tag": "ignite",
+    "img": "ignite-v300-ultra-slim_strawberry-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
