@@ -1129,5 +1129,89 @@
     "provinces": [
       "cordoba"
     ]
+  },
+  {
+    "id": "elfbar-trio-40k-sakura-grape-4fuj",
+    "brand": "ELFBAR TRIO 40K",
+    "flavor": "SAKURA GRAPE",
+    "price": 10,
+    "puffs": "40000",
+    "tag": "elfbar-trio-40k",
+    "img": "elfbar-trio-40k_sakura-grape.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-trio-40k-cool-menthol-xexh",
+    "brand": "ELFBAR TRIO 40K",
+    "flavor": "COOL MENTHOL",
+    "price": 10,
+    "puffs": "40000",
+    "tag": "elfbar-trio-40k",
+    "img": "elfbar-trio-40k_cool-menthol.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15k-americano-ice-ccpc",
+    "brand": "ELFBAR BC 15K",
+    "flavor": "AMERICANO ICE",
+    "price": 10,
+    "puffs": "150000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15k_americano-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15k-miami-mint-b9f4",
+    "brand": "ELFBAR BC 15K",
+    "flavor": "MIAMI MINT",
+    "price": 10,
+    "puffs": "150000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15k_miami-mint.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15k-stawberry-watermelon-rgg2",
+    "brand": "ELFBAR BC 15K",
+    "flavor": "STAWBERRY WATERMELON",
+    "price": 10,
+    "puffs": "150000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15k_stawberry-watermelon.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15-mango-magic-rw6m",
+    "brand": "ELFBAR BC 15",
+    "flavor": "MANGO MAGIC",
+    "price": 10,
+    "puffs": "150000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15_mango-magic.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15-bubbaloo-grape-v4nl",
+    "brand": "ELFBAR BC 15",
+    "flavor": "BUBBALOO GRAPE",
+    "price": 10,
+    "puffs": "150000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15_bubbaloo-grape.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
