@@ -1273,5 +1273,29 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v300-ultra-slim-green-apple-7m2t",
+    "brand": "IGNITE V300 ULTRA SLIM",
+    "flavor": "GREEN APPLE",
+    "price": 10,
+    "puffs": "35.000",
+    "tag": "ignite",
+    "img": "ignite-v300-ultra-slim_green-apple.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-v500-strawberry-watermelon-yr2f",
+    "brand": "IGNITE V500",
+    "flavor": "STRAWBERRY WATERMELON",
+    "price": 10,
+    "puffs": "35.000",
+    "tag": "ignite",
+    "img": "ignite-v500_strawberry-watermelon.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
