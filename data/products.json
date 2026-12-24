@@ -1266,7 +1266,7 @@
     "id": "ignite-v300-ultra-slim-strawberry-ice-emg0",
     "brand": "IGNITE V300 ULTRA SLIM",
     "flavor": "STRAWBERRY ICE",
-    "price": 10,
+    "price": 30000,
     "puffs": "30000",
     "tag": "ignite",
     "img": "ignite-v300-ultra-slim_strawberry-ice.jpg",
@@ -1278,7 +1278,7 @@
     "id": "ignite-v300-ultra-slim-green-apple-7m2t",
     "brand": "IGNITE V300 ULTRA SLIM",
     "flavor": "GREEN APPLE",
-    "price": 10,
+    "price": 30000,
     "puffs": "35.000",
     "tag": "ignite",
     "img": "ignite-v300-ultra-slim_green-apple.jpg",
@@ -1306,6 +1306,90 @@
     "puffs": "35.000",
     "tag": "ignite",
     "img": "ignite-v500_stawberry-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-v500-mango-passion-fruit-s4e5",
+    "brand": "IGNITE V500",
+    "flavor": "MANGO PASSION FRUIT",
+    "price": 30000,
+    "puffs": "50000",
+    "tag": "ignite",
+    "img": "ignite-v500_mango-passion-fruit.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-v500-cool-menthol-uvxl",
+    "brand": "IGNITE V500",
+    "flavor": "COOL MENTHOL",
+    "price": 30,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_cool-menthol.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "dinner-lady-luma-40-mango-ice-xdgs",
+    "brand": "DINNER LADY LUMA 40",
+    "flavor": "MANGO ICE",
+    "price": 10,
+    "puffs": "40.000",
+    "tag": "ignite",
+    "img": "dinner-lady-luma-40_mango-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "dinner-lady-luma-40-strawberry-ice-aqj5",
+    "brand": "DINNER LADY LUMA 40",
+    "flavor": "STRAWBERRY ICE",
+    "price": 10,
+    "puffs": "40.000",
+    "tag": "ignite",
+    "img": "dinner-lady-luma-40_strawberry-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "dinner-lady-luma-40-grape-ice-bov7",
+    "brand": "DINNER LADY LUMA 40",
+    "flavor": "GRAPE ICE",
+    "price": 10,
+    "puffs": "40.000",
+    "tag": "ignite",
+    "img": "dinner-lady-luma-40_grape-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "dinner-lady-luma-40-peach-mango-watermelon-id74",
+    "brand": "DINNER LADY LUMA 40",
+    "flavor": "PEACH MANGO WATERMELON",
+    "price": 10,
+    "puffs": "40.000",
+    "tag": "ignite",
+    "img": "dinner-lady-luma-40_peach-mango-watermelon.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "dinner-lady-luma-40-watermelon-ice-brrf",
+    "brand": "DINNER LADY LUMA 40",
+    "flavor": "WATERMELON ICE",
+    "price": 10,
+    "puffs": "40.000",
+    "tag": "ignite",
+    "img": "dinner-lady-luma-40_watermelon-ice.jpg",
     "provinces": [
       "catamarca"
     ]
