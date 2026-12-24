@@ -1418,5 +1418,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v500-strawberry-kiwi-610z",
+    "brand": "IGNITE V500",
+    "flavor": "STRAWBERRY KIWI",
+    "price": 10,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_strawberry-kiwi.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
