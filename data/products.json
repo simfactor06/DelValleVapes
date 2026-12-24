@@ -2,7 +2,7 @@
   {
     "id": "rabbeats-watermelon-ice",
     "brand": "RabBeats RC50000",
-    "flavor": "Watermelon Ice  (SIN STOCK)",
+    "flavor": "Watermelon Ice",
     "price": 24500,
     "puffs": "50000",
     "img": "rabbeats-rc50000_watermelon-ice.jfif",
@@ -50,7 +50,7 @@
   {
     "id": "rabbeats-strawberry-kiwi-ice",
     "brand": "RabBeats RC50000",
-    "flavor": "MIAMI MINT  (SIN STOCK)",
+    "flavor": "MIAMI MINT",
     "price": 24500,
     "puffs": "50000",
     "img": "rabbeats-rc50000_kiwi-passion-fruit-guava.jfif",
@@ -929,7 +929,7 @@
   {
     "id": "rabbeats-rc50000-strawberry-ice-sokt",
     "brand": "RabBeats RC50000",
-    "flavor": "STRAWBERRY ICE  (SIN STOCK)",
+    "flavor": "STRAWBERRY ICE",
     "price": 24500,
     "puffs": "50000",
     "tag": "rabbeats",
