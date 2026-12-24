@@ -1147,7 +1147,7 @@
     "id": "elfbar-bc-15k-americano-ice-ccpc",
     "brand": "ELFBAR BC 15K",
     "flavor": "AMERICANO ICE",
-    "price": 10,
+    "price": 20,
     "puffs": "150000",
     "tag": "te6000",
     "img": "elfbar-bc-15k_americano-ice.jpg",
@@ -1159,7 +1159,7 @@
     "id": "elfbar-bc-15k-miami-mint-b9f4",
     "brand": "ELFBAR BC 15K",
     "flavor": "MIAMI MINT",
-    "price": 10,
+    "price": 20,
     "puffs": "150000",
     "tag": "te6000",
     "img": "elfbar-bc-15k_miami-mint.jpg",
@@ -1487,6 +1487,30 @@
     "puffs": "15.000",
     "tag": "te6000",
     "img": "elfbar-bc-15_strawberry-kiwi.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "elfbar-bc-15-watermelon-ice-2v9o",
+    "brand": "ELFBAR BC 15",
+    "flavor": "WATERMELON ICE",
+    "price": 20,
+    "puffs": "15.000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15_watermelon-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
+  },
+  {
+    "id": "ignite-v500-green-apple-peach-kiwi-sbwi",
+    "brand": "IGNITE V500",
+    "flavor": "GREEN APPLE PEACH KIWI",
+    "price": 10,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_green-apple-peach-kiwi.jpg",
     "provinces": [
       "catamarca"
     ]
