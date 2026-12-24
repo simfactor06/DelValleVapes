@@ -1406,5 +1406,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v500-pineapple-mango-6nj2",
+    "brand": "IGNITE V500",
+    "flavor": "PINEAPPLE MANGO",
+    "price": 10,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_pineapple-mango.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
