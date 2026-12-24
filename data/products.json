@@ -8,8 +8,7 @@
     "img": "rabbeats-rc50000_watermelon-ice.jfif",
     "tag": "rabbeats",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -21,8 +20,7 @@
     "img": "rabbeats-rc50000_strawberry-kiwi-ice.jfif",
     "tag": "rabbeats",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -46,8 +44,7 @@
     "img": "rabbeats-rc50000_triple-berry.jfif",
     "tag": "rabbeats",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -59,8 +56,7 @@
     "img": "rabbeats-rc50000_kiwi-passion-fruit-guava.jfif",
     "tag": "rabbeats",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -216,8 +212,7 @@
     "tag": "ebcreate",
     "img": "elfbar-ebcreate-bc-pro_blue-razz-ice.webp",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -229,8 +224,7 @@
     "tag": "ebcreate",
     "img": "bc-pro-40k-ebcreate_black-mint-ice.jpg",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -242,8 +236,7 @@
     "tag": "ebcreate",
     "img": "elfbar-bc-pro-40k-ebcreate_strawberry-raspberry-frost.jpg",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -267,8 +260,7 @@
     "tag": "ebcreate",
     "img": "elfbar-bc-pro-40k-ebcreate_blackberry-grape.blackberry grape",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -292,8 +284,7 @@
     "tag": "ebcreate",
     "img": "elfbar-bc-pro-40k-ebcreate_grape-twist.jpg",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -365,8 +356,7 @@
     "tag": "elfbar-iceking",
     "img": "elfbar-ice-king-summer-edition-40k_green-apple-slush.jfif",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
@@ -468,7 +458,7 @@
   {
     "id": "elfbar-te-30k-watermelon-yo5v",
     "brand": "ELFBAR TE 30K",
-    "flavor": "MIAMI MINT",
+    "flavor": "MIAMI MINT  (SIN STOCK)",
     "price": 23500,
     "puffs": "30000",
     "tag": "elfbar-te30k",
@@ -492,7 +482,7 @@
   {
     "id": "elfbar-te-30k-peach-mango-watermelon-u90m",
     "brand": "ELFBAR TE 30K",
-    "flavor": "PEACH MANGO WATERMELON",
+    "flavor": "PEACH MANGO WATERMELON  (SIN STOCK)",
     "price": 23500,
     "puffs": "30000",
     "tag": "elfbar-te30k",
@@ -504,7 +494,7 @@
   {
     "id": "elfbar-te-30k-bubbalo-tutti-frutti-krdu",
     "brand": "ELFBAR TE 30K",
-    "flavor": "BUBBALO TUTTI FRUTTI",
+    "flavor": "BUBBALO TUTTI FRUTTI    (SIN STOCK)",
     "price": 23500,
     "puffs": "30000",
     "tag": "elfbar-te30k",
@@ -1054,14 +1044,13 @@
     "tag": "ebcreate",
     "img": "elfbar-bc-pro-40k-ebcreate_raspberry-mallo.jfif",
     "provinces": [
-      "catamarca",
-      "cordoba"
+      "catamarca"
     ]
   },
   {
     "id": "elfbar-te-30k-peach-mango-watermelon-g15h",
     "brand": "ELFBAR TE 30k",
-    "flavor": "PINEAPPLE MANGO",
+    "flavor": "PINEAPPLE MANGO   (SIN STOCK)",
     "price": 23500,
     "puffs": "30.000",
     "tag": "elfbar-te30k",
