@@ -1297,5 +1297,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v500-stawberry-ice-ejwl",
+    "brand": "IGNITE V500",
+    "flavor": "STAWBERRY ICE",
+    "price": 10,
+    "puffs": "35.000",
+    "tag": "ignite",
+    "img": "ignite-v500_stawberry-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
