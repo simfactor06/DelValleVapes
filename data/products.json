@@ -1466,5 +1466,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "elfbar-bc-15-strawberry-ice-acbg",
+    "brand": "ELFBAR BC 15",
+    "flavor": "STRAWBERRY ICE",
+    "price": 20,
+    "puffs": "15.000",
+    "tag": "te6000",
+    "img": "elfbar-bc-15_strawberry-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
