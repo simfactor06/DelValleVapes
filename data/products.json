@@ -1394,5 +1394,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v500-green-apple-68wn",
+    "brand": "IGNITE V500",
+    "flavor": "GREEN APPLE",
+    "price": 10,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_green-apple.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
