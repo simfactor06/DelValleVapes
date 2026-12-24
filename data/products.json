@@ -1382,5 +1382,17 @@
     "provinces": [
       "catamarca"
     ]
+  },
+  {
+    "id": "ignite-v500-grape-ice-py3h",
+    "brand": "IGNITE V500",
+    "flavor": "GRAPE ICE",
+    "price": 10,
+    "puffs": "50.000",
+    "tag": "ignite",
+    "img": "ignite-v500_grape-ice.jpg",
+    "provinces": [
+      "catamarca"
+    ]
   }
 ]
