@@ -520,15 +520,23 @@
     const el = $("#sectionsTable");
     el.innerHTML = state.sections
       .map(
-        (s, i) => `
+        (s, i) => {
+          const imgSrc = pendingImages["assets/sections/" + s.img]
+            ? "data:image/*;base64," + pendingImages["assets/sections/" + s.img]
+            : "../assets/sections/" + s.img;
+          return `
       <div class="a-section-row" data-idx="${i}">
-        <img src="../assets/sections/${s.img}" alt="">
+        <img src="${imgSrc}" alt="">
         <div>
           <input type="text" data-field="label" value="${s.label}" placeholder="Nombre visible">
           <input type="text" data-field="sub" value="${s.sub}" placeholder="Subtítulo (ej: 30.000 puffs)">
         </div>
-        <span class="a-row__meta">tag: ${s.tag}</span>
-      </div>`
+        <div style="display:flex; flex-direction:column; gap:.4rem; align-items:flex-end">
+          <span class="a-row__meta">tag: ${s.tag}</span>
+          <button class="a-btn a-btn--danger a-btn--sm" data-delsection="${i}">Eliminar</button>
+        </div>
+      </div>`;
+        }
       )
       .join("");
 
@@ -540,7 +548,99 @@
         markDirty();
       });
     });
+
+    $$("#sectionsTable [data-delsection]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const idx = parseInt(btn.getAttribute("data-delsection"), 10);
+        const sec = state.sections[idx];
+        const used = state.products.filter((p) => p.tag === sec.tag).length;
+        let msg = `¿Eliminar la sección "${sec.label}"? (se aplica al publicar)`;
+        if (used > 0) {
+          msg += `\n\nOJO: hay ${used} producto(s) en esta sección. Si la borrás, esos productos dejan de aparecer en el sitio hasta que los muevas a otra sección.`;
+        }
+        if (!confirm(msg)) return;
+        state.sections.splice(idx, 1);
+        markDirty();
+        renderSectionsTable();
+        populateTagSelect();
+      });
+    });
   }
+
+  // ---------------- Section create modal ----------------
+  let currentSectionImageFile = null;
+  let sTagManual = false;
+
+  function openSectionModal() {
+    currentSectionImageFile = null;
+    sTagManual = false;
+    $("#sectionModalError").hidden = true;
+    $("#sImagePreview").innerHTML = "";
+    $("#sImageFile").value = "";
+    $("#sLabel").value = "";
+    $("#sSub").value = "";
+    $("#sTag").value = "";
+    $("#sectionModalOverlay").hidden = false;
+    $("#sectionModal").hidden = false;
+  }
+  function closeSectionModal() {
+    $("#sectionModalOverlay").hidden = true;
+    $("#sectionModal").hidden = true;
+  }
+
+  $("#addSectionBtn").addEventListener("click", openSectionModal);
+  $("#sectionModalClose").addEventListener("click", closeSectionModal);
+  $("#sectionModalOverlay").addEventListener("click", closeSectionModal);
+
+  $("#sTag").addEventListener("input", () => { sTagManual = true; });
+  $("#sLabel").addEventListener("input", () => {
+    if (!sTagManual) $("#sTag").value = slugify($("#sLabel").value);
+  });
+
+  $("#sImageFile").addEventListener("change", (e) => {
+    const file = e.target.files[0];
+    if (!file) return;
+    currentSectionImageFile = file;
+    const reader = new FileReader();
+    reader.onload = () => { $("#sImagePreview").innerHTML = `<img src="${reader.result}" alt="">`; };
+    reader.readAsDataURL(file);
+  });
+
+  $("#sSaveBtn").addEventListener("click", async () => {
+    const label = $("#sLabel").value.trim();
+    const sub = $("#sSub").value.trim();
+    const tag = slugify($("#sTag").value.trim() || label);
+    const errEl = $("#sectionModalError");
+
+    if (!label || !tag) {
+      errEl.textContent = "Completá el nombre de la sección.";
+      errEl.hidden = false;
+      return;
+    }
+    if (state.sections.some((s) => s.tag === tag)) {
+      errEl.textContent = "Ya existe una sección con ese tag. Cambiá el nombre o el tag.";
+      errEl.hidden = false;
+      return;
+    }
+    if (!currentSectionImageFile) {
+      errEl.textContent = "Subí una foto de portada para la sección.";
+      errEl.hidden = false;
+      return;
+    }
+    errEl.hidden = true;
+
+    const ext = currentSectionImageFile.name.split(".").pop().toLowerCase();
+    const imgFilename = `${tag}.${ext}`;
+    const base64 = await fileToBase64(currentSectionImageFile);
+    pendingImages["assets/sections/" + imgFilename] = base64;
+
+    state.sections.push({ tag, label, sub, img: imgFilename });
+
+    markDirty();
+    closeSectionModal();
+    renderSectionsTable();
+    populateTagSelect();
+  });
 
   // ---------------- Tabs ----------------
   $$(".a-tab").forEach((tab) => {

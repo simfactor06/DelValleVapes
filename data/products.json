@@ -1209,7 +1209,7 @@
     "flavor": "DOUBLE APPLE ICE",
     "price": 32000,
     "puffs": "400000",
-    "tag": "ignite",
+    "tag": "ignite-shisha",
     "img": "ignite-shisha-40k_double-apple-ice.jpg",
     "provinces": [
       "catamarca"
@@ -1221,7 +1221,7 @@
     "flavor": "TRIPLE MINT",
     "price": 32000,
     "puffs": "400000",
-    "tag": "ignite",
+    "tag": "ignite-shisha",
     "img": "ignite-shisha-40k_triple-mint.jpg",
     "provinces": [
       "catamarca"
@@ -1233,7 +1233,7 @@
     "flavor": "WHITE GRAPE ICE",
     "price": 32000,
     "puffs": "40000",
-    "tag": "ignite",
+    "tag": "ignite-shisha",
     "img": "ignite-shisha-40k_white-grape-ice.jpg",
     "provinces": [
       "catamarca"
@@ -1245,7 +1245,7 @@
     "flavor": "MELON MANGO BERRIES",
     "price": 32000,
     "puffs": "40000",
-    "tag": "ignite",
+    "tag": "ignite-shisha",
     "img": "ignite-shisha-40k_melon-mango-berries.jpg",
     "provinces": [
       "catamarca"
@@ -1329,7 +1329,7 @@
     "flavor": "MANGO ICE",
     "price": 28000,
     "puffs": "40.000",
-    "tag": "ignite",
+    "tag": "dinner-luma",
     "img": "dinner-lady-luma-40_mango-ice.jpg",
     "provinces": [
       "catamarca"
@@ -1341,7 +1341,7 @@
     "flavor": "STRAWBERRY ICE",
     "price": 28000,
     "puffs": "40.000",
-    "tag": "ignite",
+    "tag": "dinner-luma",
     "img": "dinner-lady-luma-40_strawberry-ice.jpg",
     "provinces": [
       "catamarca"
@@ -1353,7 +1353,7 @@
     "flavor": "GRAPE ICE",
     "price": 28000,
     "puffs": "40.000",
-    "tag": "ignite",
+    "tag": "dinner-luma",
     "img": "dinner-lady-luma-40_grape-ice.jpg",
     "provinces": [
       "catamarca"
@@ -1365,7 +1365,7 @@
     "flavor": "PEACH MANGO WATERMELON",
     "price": 28000,
     "puffs": "40.000",
-    "tag": "ignite",
+    "tag": "dinner-luma",
     "img": "dinner-lady-luma-40_peach-mango-watermelon.jpg",
     "provinces": [
       "catamarca"
@@ -1377,7 +1377,7 @@
     "flavor": "WATERMELON ICE",
     "price": 28000,
     "puffs": "40.000",
-    "tag": "ignite",
+    "tag": "dinner-luma",
     "img": "dinner-lady-luma-40_watermelon-ice.jpg",
     "provinces": [
       "catamarca"

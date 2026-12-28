@@ -105,7 +105,10 @@
 
   <!-- SECTIONS TAB -->
   <section class="a-panel" id="tabSections" hidden>
-    <p class="a-muted">Estas son las tiles que se ven en la pantalla de inicio. El "tag" tiene que coincidir con el de los productos de esa línea.</p>
+    <div class="a-panel__header">
+      <p class="a-muted" style="margin:0; flex:1; min-width:200px">Estas son las tiles de la pantalla de inicio. Podés crear secciones nuevas o borrarlas. El "tag" tiene que coincidir con el de los productos de esa línea.</p>
+      <button class="a-btn a-btn--secondary" id="addSectionBtn">+ Nueva sección</button>
+    </div>
     <div class="a-table" id="sectionsTable"></div>
   </section>
 
@@ -144,6 +147,33 @@
   <div class="a-modal__footer">
     <button class="a-btn a-btn--danger" id="pDeleteBtn">Eliminar producto</button>
     <button class="a-btn a-btn--primary" id="pSaveBtn">Guardar en la lista</button>
+  </div>
+</div>
+
+<!-- ===================== SECTION CREATE MODAL ===================== -->
+<div class="a-modal-overlay" id="sectionModalOverlay" hidden></div>
+<div class="a-modal" id="sectionModal" hidden>
+  <div class="a-modal__header">
+    <h2>Nueva sección</h2>
+    <button class="a-modal__close" id="sectionModalClose">✕</button>
+  </div>
+  <div class="a-modal__body">
+    <label class="a-field"><span>Nombre visible</span><input type="text" id="sLabel" placeholder="ej: Dinner Luma 40K"></label>
+    <label class="a-field"><span>Subtítulo</span><input type="text" id="sSub" placeholder="ej: 40.000 puffs"></label>
+    <label class="a-field">
+      <span>Tag (identificador)</span>
+      <input type="text" id="sTag" placeholder="se completa solo">
+    </label>
+    <p class="a-hint">El tag se arma solo con el nombre. No hace falta tocarlo — solo cambialo si sabés lo que hacés. Tiene que ser único.</p>
+    <label class="a-field">
+      <span>Foto de portada</span>
+      <input type="file" id="sImageFile" accept="image/*">
+    </label>
+    <div class="a-preview" id="sImagePreview"></div>
+    <p class="a-error" id="sectionModalError" hidden></p>
+  </div>
+  <div class="a-modal__footer">
+    <button class="a-btn a-btn--primary a-btn--block" id="sSaveBtn">Guardar sección</button>
   </div>
 </div>
 
