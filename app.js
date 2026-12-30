@@ -403,14 +403,14 @@
     provinceGridEl.innerHTML = "";
     PROVINCES.forEach((prov) => {
       const count = PRODUCTS.filter((p) => (p.provinces || ["catamarca"]).includes(prov.id)).length;
-      const empty = count === 0;
+      const empty = prov.closed || count === 0;
       const card = document.createElement("button");
       card.className = "prov-card" + (empty ? " prov-card--empty" : "");
       card.setAttribute("aria-label", `Elegir ${prov.label}`);
       card.innerHTML = `
         <span class="prov-card__pin">📍</span>
         <span class="prov-card__name">${prov.label}</span>
-        <span class="prov-card__count">${empty ? "Próximamente" : count + " productos"}</span>
+        <span class="prov-card__count">${prov.closed ? "Cerrado por ahora" : empty ? "Próximamente" : count + " productos"}</span>
       `;
       if (empty) {
         card.setAttribute("aria-disabled", "true");
@@ -516,7 +516,7 @@
 
       // If a valid province was chosen before (and still has stock), skip straight to catalog.
       const chosen = PROVINCES.find((p) => p.id === activeProvince);
-      const chosenHasStock = chosen && PRODUCTS.some((p) => (p.provinces || ["catamarca"]).includes(activeProvince));
+      const chosenHasStock = chosen && !chosen.closed && PRODUCTS.some((p) => (p.provinces || ["catamarca"]).includes(activeProvince));
       if (chosenHasStock) {
         document.getElementById("currentProvinceLabel").textContent = chosen.label;
         buildHeroBrandLinks();
@@ -525,6 +525,7 @@
         enterCatalogScreen();
         showSections();
       } else {
+        if (chosen && chosen.closed) clearCart(); // no arrastrar el carrito de una provincia cerrada
         activeProvince = null;
         goToProvincePicker();
       }

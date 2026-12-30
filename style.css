@@ -199,7 +199,7 @@ body.catalog-active .prov-screen{ display:none; }
 .prov-card:focus-visible{ outline:2px solid var(--frost-cyan); outline-offset:3px; }
 .prov-card__pin{ font-size:2.8rem; display:block; margin-bottom:.7rem; filter: drop-shadow(0 4px 10px rgba(0,0,0,.5)); }
 .prov-card__name{
-  font-family: var(--font-elegant); font-weight:700; font-size:1.7rem; display:block; margin-bottom:.35rem;
+  font-family: var(--font-elegant); font-weight:700; font-size:1.7rem; display:block; margin-bottom:.35rem; color: var(--text);
 }
 .prov-card__count{ font-family: var(--font-led); font-size:.82rem; color: var(--frost-cyan); }
 .prov-card--empty{ opacity:.5; cursor:not-allowed; }

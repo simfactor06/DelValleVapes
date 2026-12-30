@@ -10,6 +10,7 @@
     {
       "id": "cordoba",
       "label": "Córdoba",
+      "closed": true,
       "whatsappNumber": "5493834698000"
     }
   ]
